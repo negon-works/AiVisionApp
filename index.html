@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Vision App — Photo Editing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="content">
+      <h1>Transform Your Photos with <span>AI Vision</span></h1>
+      <p>Experience next-gen AI photo editing — enhance, retouch, and stylize in one tap.</p>
+      <button class="cta">Try it for free</button>
+    </div>
+
+    <div class="mockups">
+      <img src="dark.jpg" alt="App Mockup 1" class="mockup mockup1">
+      <img src="mockup1.webp" alt="App Mockup 2" class="mockup mockup2">
+    </div>
+  </section>
+
+  <!-- AI Photo Enhancer Section -->
+  <section class="enhancer-section">
+    <div class="enhancer-inner">
+      <!-- Upload Box -->
+      <div class="upload-box" id="uploadBox">
+        <label for="fileInput" class="upload-label">
+          <div class="plus-icon">+</div>
+          <p>Click or Drag & Drop your photo</p>
+        </label>
+        <input type="file" id="fileInput" accept="image/*" />
+      </div>
+
+      <!-- Demo / Preview -->
+      <div class="demo-card" id="demoCard">
+        <img id="originalImage" src="https://images.unsplash.com/photo-1593642532973-d31b6557fa68?auto=format&fit=crop&w=600&q=80" alt="Demo Original" class="blurred">
+        <img id="enhancedImage" src="https://images.unsplash.com/photo-1593642532973-d31b6557fa68?auto=format&fit=crop&w=600&q=80" alt="Demo Enhanced">
+        <div class="slider" id="slider"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features">
+    <div class="features-inner">
+      <h2>Powerful AI Tools</h2>
+      <p class="subtext">Crafted for creators who want perfect results in seconds.</p>
+      <div class="feature-grid">
+        <div class="feature-card feature">
+          <div class="feature-glow"></div>
+          <h3>AI Retouch</h3>
+          <p>Remove blemishes and smooth skin with intelligent precision.</p>
+        </div>
+        <div class="feature-card feature">
+          <div class="feature-glow"></div>
+          <h3>Instant Filters</h3>
+          <p>Apply professional-grade tones in a single tap.</p>
+        </div>
+        <div class="feature-card feature">
+          <div class="feature-glow"></div>
+          <h3>Smart Backgrounds</h3>
+          <p>Automatically replace or blur your photo background.</p>
+        </div>
+        <div class="feature-card feature">
+          <div class="feature-glow"></div>
+          <h3>One-Tap Enhance</h3>
+          <p>Boost clarity, colors, and lighting instantly.</p>
+        </div>
+        <div class="feature-card feature">
+          <div class="feature-glow"></div>
+          <h3>AI Style Transfer</h3>
+          <p>Turn photos into artworks by applying creative AI-driven styles.</p>
+        </div>
+        <div class="feature-card feature">
+          <div class="feature-glow"></div>
+          <h3>Object Eraser</h3>
+          <p>Erase unwanted elements from your photos seamlessly using AI fill.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <h2>Start Editing Smarter Today</h2>
+    <button class="cta large">Try AI Vision for Free</button>
+  </section>
+
+  <footer>
+    © 2025 AI Vision. All rights reserved.
+  </footer>
+
+  <!-- Fullscreen Drag Overlay -->
+  <div id="dragOverlay">Drop anywhere to upload your photo</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
